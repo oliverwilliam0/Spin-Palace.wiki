@@ -1,0 +1,1 @@
+Spin Palace casino er et av de store og anerkjente casinoene du vil finne [spin-palace](https://no.spinmadness17.com/spin-palace/). De har mottatt en rekke priser for trygt og rettferdig spill og de har hatt stor suksess helt siden lanseringen deres.
