@@ -10,6 +10,6 @@ Fra min siste oppdatering i , er Spin Palace et etablert nettcasino som tilbyr e
 
 Hvis du ønsker å få tilgang til Spin Palace online, kan du vanligvis gjøre det ved å besøke nettstedet deres ved å bruke en nettleser på datamaskinen eller mobilenheten din. Husk at regler for online gambling kan variere fra sted til sted, så sørg for at online gambling er lovlig i din jurisdiksjon før du deltar.
 
-For å få tilgang til Spin Palace eller et hvilket som helst annet nettkasino, søk ganske enkelt etter kasinoets nettside i din foretrukne søkemotor eller skriv inn URL-adressen direkte i nettleserens adresselinje. Derfra kan du opprette en konto, gjøre innskudd og begynne å spille favorittspillene dine.
+For å få tilgang til [spin-palace](https://no.spinmadness17.com/) eller et hvilket som helst annet nettkasino, søk ganske enkelt etter kasinoets nettside i din foretrukne søkemotor eller skriv inn URL-adressen direkte i nettleserens adresselinje. Derfra kan du opprette en konto, gjøre innskudd og begynne å spille favorittspillene dine.
 
 Husk å spille ansvarlig og bare satse det du har råd til å tape. Hvis du er usikker på online gambling eller har bekymringer om avhengighet, bør du vurdere å søke støtte fra ressurser dedikert til ansvarlig gambling.
